@@ -12,9 +12,9 @@ const Skills = () => {
       { name: 'React', level: 80 }
     ],
     backend: [
-      { name:'Java',level: 75},
+      { name:'Node Js',level: 75},
       { name: 'Python', level: 80 },
-      { name: 'Django REST Framework', level: 75 },
+      { name: 'Django', level: 75 },
       { name: 'MongoDB', level: 75 },
       { name: 'PostgreSQL', level: 70 }
     ],
