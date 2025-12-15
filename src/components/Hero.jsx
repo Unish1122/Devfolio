@@ -62,10 +62,10 @@ const Hero = () => {
             </div>
             <div className="flex gap-4 justify-center lg:justify-start">
               {[
-                { icon: 'fab fa-github', href: 'https://github.com' },
+                { icon: 'fab fa-github', href: 'https://github.com/Unish1122' },
                 { icon: 'fab fa-linkedin', href: 'https://linkedin.com' },
                 { icon: 'fab fa-twitter', href: 'https://twitter.com' },
-                { icon: 'fas fa-envelope', href: 'mailto:your.email@example.com' },
+                { icon: 'fas fa-envelope', href: 'mailto:unishunish143@gmail.com' },
               ].map((social, index) => (
                 <a
                   key={index}
